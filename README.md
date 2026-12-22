@@ -4,11 +4,13 @@ Free app for Mac and Windows that downloads a video from its link: the whole vid
 
 ## Download
 
-Get the latest version from [Releases](https://github.com/Romuzus/grabity-releases/releases/latest):
+These links always download the latest version:
 
-- **Mac (Apple chip)**: `grabity-x.y.z-arm64.dmg`
-- **Mac (Intel)**: `grabity-x.y.z.dmg`
-- **Windows**: `grabity-Setup-x.y.z.exe`
+- **[Mac (Apple chip)](https://github.com/Romuzus/grabity-releases/releases/latest/download/grabity-mac-arm64.dmg)**
+- **[Mac (Intel)](https://github.com/Romuzus/grabity-releases/releases/latest/download/grabity-mac-intel.dmg)**
+- **[Windows](https://github.com/Romuzus/grabity-releases/releases/latest/download/grabity-windows-setup.exe)**
+
+Not sure which Mac you have? Apple menu › About This Mac: "Chip Apple M…" means Apple chip, "Processor Intel" means Intel. All versions: [Releases](https://github.com/Romuzus/grabity-releases/releases).
 
 ## First launch on Mac
 
@@ -39,11 +41,13 @@ App gratuite pour Mac et Windows qui télécharge une vidéo à partir de son li
 
 ## Télécharger
 
-La dernière version est dans [Releases](https://github.com/Romuzus/grabity-releases/releases/latest) :
+Ces liens téléchargent toujours la dernière version :
 
-- **Mac (puce Apple)** : `grabity-x.y.z-arm64.dmg`
-- **Mac (Intel)** : `grabity-x.y.z.dmg`
-- **Windows** : `grabity-Setup-x.y.z.exe`
+- **[Mac (puce Apple)](https://github.com/Romuzus/grabity-releases/releases/latest/download/grabity-mac-arm64.dmg)**
+- **[Mac (Intel)](https://github.com/Romuzus/grabity-releases/releases/latest/download/grabity-mac-intel.dmg)**
+- **[Windows](https://github.com/Romuzus/grabity-releases/releases/latest/download/grabity-windows-setup.exe)**
+
+Tu ne sais pas quel Mac tu as ? Menu Pomme › À propos de ce Mac : « Puce Apple M… » = puce Apple, « Processeur Intel » = Intel. Toutes les versions : [Releases](https://github.com/Romuzus/grabity-releases/releases).
 
 ## Première ouverture sur Mac
 
